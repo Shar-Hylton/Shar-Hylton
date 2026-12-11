@@ -19,19 +19,9 @@
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/shar-hylton/shar-hylton/output/github-snake.svg" alt="GitHub contribution snake" width="100%"/>
 </picture>
 
 </div>
@@ -103,9 +93,10 @@ width="38%"
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shar-hylton&bg_color=0d1117&color=ffffff&line=58a6ff&point=ffffff&area=true&hide_border=true&custom_title=Shar%27s%20GitHub%20Activity" width="100%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shar-hylton&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=A371F7&fire=A371F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="90%"/>
 
 </div>
+
 
 ---
 
