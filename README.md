@@ -104,37 +104,34 @@ width="38%"
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="25%">
+<td align="center" width="25%" valign="top">
 
-### Frontend
+**🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css" />
-
-</td>
-
-<td align="center" width="25%">
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&perline=4&theme=dark"/>
 
 </td>
+<td align="center" width="25%" valign="top">
 
-<td align="center" width="25%">
+**⚙️ Backend**
 
-### 🗄️ Data & Cloud
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,aws" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi&perline=4&theme=dark"/>
 
 </td>
+<td align="center" width="25%" valign="top">
 
-<td align="center" width="25%">
+**🗄️ Data & Cloud**
 
-### 🛠️ Tools
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,aws&perline=4&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma" />
+</td>
+<td align="center" width="25%" valign="top">
+
+**🛠️ Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma&perline=4&theme=dark"/>
 
 </td>
 </tr>
