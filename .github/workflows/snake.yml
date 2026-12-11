@@ -22,7 +22,7 @@ jobs:
           github_user_name: shar-hylton
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#A371F7&color_dots=#161B22,#1E3A8A,#3B5BDB,#58A6FF,#A371F7
 
       - name: Publish snake
         uses: peaceiris/actions-gh-pages@v4
